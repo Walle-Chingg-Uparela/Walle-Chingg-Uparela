@@ -39,20 +39,6 @@ Proyectos desarrollados a partir de problemas, ideas e intereses relacionados co
   <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="400"/>
 </a>
 
----
-
-### 🎓 Académico / Academic
-
-#### Maestría en Inteligencia Analítica de Datos
-
-Repositorio con actividades, proyectos y trabajos desarrollados durante mi formación en **Analítica de Datos**, incluyendo diferentes aproximaciones al análisis, visualización y modelamiento de datos.
-
-<a href="https://github.com/Walle-Chingg-Uparela/MIAD">
-  <img src="miadportafolio.jpg" alt="Portafolio Maestría en Analítica de Datos" width="400"/>
-</a>
-
----
-
 ## 🛠️ Tecnologías y herramientas / Technologies & Tools
 
 ### 👨‍💻 Lenguajes / Languages
