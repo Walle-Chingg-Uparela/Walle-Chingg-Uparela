@@ -33,7 +33,7 @@ Con un año y 3 meses empezando como ingeniero  y casi un año estudiando posgra
 
 ### 📂 Datos para el día 
 
-Proyectos desarrollados a partir de problemas, ideas e intereses relacionados con **Data Analytics, Machine Learning, y programación.
+Proyectos desarrollados a partir de problemas, ideas e intereses relacionados con Data Analytics, Machine Learning, y programación.
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
   <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
@@ -71,9 +71,9 @@ Proximamente....
 
 ## 🧭 En construcción / Currently Building
 
-Este perfil representa mi evolución desde la **Ingeniería Mecatrónica y la Automatización Industrial hacia la Analítica de Datos y Machine Learning**.
+Este perfil representa mi evolución desde la **Ingeniería Mecatrónica y la Automatización Industrial hacia la Analítica de Datos**.
 
-Mi objetivo es seguir construyendo proyectos donde estas áreas puedan encontrarse.
+Mi objetivo es seguir construyendo y compartiendo conocimiento que pueda ser de ayuda y guia.
 
 > **Engineering × Data × Technology**
 
