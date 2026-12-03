@@ -36,7 +36,7 @@ Con un año y 3 meses empezando como ingeniero  y casi un año estudiando posgra
 Proyectos desarrollados a partir de problemas, ideas e intereses relacionados con **Data Analytics, Machine Learning, programación y mi experiencia en ingeniería y automatización industrial**.
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
-  <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="400"/>
+  <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
 </a>
 
 ## 🛠️ Tecnologías y herramientas / Technologies & Tools
