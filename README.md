@@ -18,7 +18,9 @@ I am currently strengthening these areas through personal, academic and applied 
 
 ---
 ##  Un poco acerca de mi 
-
+<a>
+  <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
+</a>
 
 ---
 ## 🌐 Conecta conmigo / Connect with me
