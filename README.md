@@ -35,17 +35,15 @@ I am currently strengthening these areas through personal, academic and applied 
 Con un año y 3 meses empezando como ingeniero  y casi un año estudiando posgrado, he dedicidido empezar a trabajar en mi portaflio apartir de las experiencia que he ido obteniendo, me emociona empezar , pero esa emocion debe ser un canalizador para compartir conocimiento con propositio, orden y creatividad.
 
 ---
-## 🚀 Proyectos destacados / Featured Projects
+## 👨‍💻Proyectos destacados / Featured Projects
 
-### 📂 Datos para el día 
-
-Proyectos desarrollados a partir de problemas, ideas e intereses relacionados con Data Analytics, Machine Learning, y programación.
+Proyectos desarrollados a partir de problemas, ideas e intereses de contexto laboral y academico
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
   <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
 </a>
 
-### 📂 Un poco de Automatización industrial
+## 📂 Automatización industrial - funciones, conexiones, importación de datos
 
 Proximamente....
 
