@@ -83,11 +83,4 @@ Projects developed from problems, ideas and interests
 <p>
 <a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Wall.echinguparela-red?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
   
-</p>
----
-
-
-
-
-            
-          
+</p> 
