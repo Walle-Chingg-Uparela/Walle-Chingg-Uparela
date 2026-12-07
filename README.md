@@ -70,7 +70,12 @@ proximamente
 ---
 ## 🌐 Conecta conmigo / Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Walter_Chingg-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/walterchingg)
+[![LinkedIn](https://img.shields.io/badge/WalterChinggUparela-blue?style=for-the-badge&logo=LogMeIn&logoColor=white)](https://www.linkedin.com/in/walterchingg)
+
+<p>
+<a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail"/></a>
+  
+</p>
 --
 
 ## 🧭 En construcción / Currently Building
