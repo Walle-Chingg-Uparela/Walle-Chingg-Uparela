@@ -39,6 +39,8 @@ I am currently strengthening these areas through personal, academic and applied 
  <img src="https://img.shields.io/badge/Autonics-ff751f?style=for-the-badge"/>
  <img src="https://img.shields.io/badge/Invertek-8c52ff?style=for-the-badge"/>
  <img src="https://img.shields.io/badge/Teltonika-021f77?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Klemsan-orange?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Altus-green?style=for-the-badge"/>
 </p>
 
 
