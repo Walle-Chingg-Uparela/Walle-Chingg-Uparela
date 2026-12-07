@@ -59,7 +59,7 @@ Proyectos desarrollados a partir de problemas, ideas e intereses de contexto lab
 </a>
 
 
-## 📂 Automatización industrial - funciones, conexiones, importación de datos
+## :bulb: Automatización industrial - funciones, conexiones, importación de datos
 
 proximamente
 
