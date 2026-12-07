@@ -67,6 +67,7 @@ Proyectos desarrollados a partir de problemas, ideas e intereses de contexto lab
 ## 📂 Automatización industrial - funciones, conexiones, importación de datos
 
 proximamente
+
 ---
 ## 🌐 Conecta conmigo / Connect with me
 
@@ -76,7 +77,7 @@ proximamente
 <a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail"/></a>
   
 </p>
---
+
 
 ## 🧭 En construcción / Currently Building
 
