@@ -4,7 +4,7 @@
 
 🚀 **Mechatronics Engineer | Data Analytics & Machine Learning**
 
-Mechatronics Engineer interested in the intersection between **industrial automation, programming, data analytics and Machine Learning**.
+Analista de datos con base en automatización industrial y soporte técnico
 
 I am currently strengthening these areas through personal, academic and applied projects, with the goal of transforming data and engineering problems into **useful information, tools and solutions for decision-making.**
 
@@ -84,16 +84,6 @@ Projects developed from problems, ideas and interests
 <a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Wall.echinguparela-red?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
   
 </p>
-
-
-## 🧭 En construcción / Currently Building
-
-Este perfil representa mi evolución desde la **Ingeniería Mecatrónica y la Automatización Industrial hacia la Analítica de Datos**.
-
-Mi objetivo es seguir construyendo y compartiendo conocimiento que pueda ser de ayuda y guia.
-
-> **Engineering × Data × Technology**
-
 ---
 
 
