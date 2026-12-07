@@ -44,10 +44,10 @@ I am currently strengthening these areas through personal, academic and applied 
 
 ## 📢 Novedades / Latest Updates
 
-### 🟡 29 de agosto de 2026
+### 🟡 07 de diciembre de 2026
 🚀 **Actualización del perfil**
 
-Con un año y 3 meses empezando como ingeniero  y casi un año estudiando posgrado, he dedicidido empezar a trabajar en mi portaflio apartir de las experiencia que he ido obteniendo, me emociona empezar , pero esa emocion debe ser un canalizador para compartir conocimiento con propositio, orden y creatividad.
+- alguien en la oficina de ingeniería pregunta ¿como nos desenvolvimos durante este periodo? ¿ alguien sabe? ¿ hay mediciones? , la respuesta directa es no, dentro de las oficinas de ingeniería existen mediciones que estan implicitas dentro de los procesos realizados diariamente y que son necesarios a tener en cuenta para retroalimentar el equipo y de paso compartir la visión con las otras areas involucradas, para esto , construi mi tablero de rendimiento de la oficina de ingenieria, un desarrollo que permite hacer seguimiento de rendimiento en la prestación de servicio de soporte técnico, cubriendo aspectos temporales y categoricos utiles en procesos tecnicos y comerciales.
 
 ---
 ## 👨‍💻Wal in data 
