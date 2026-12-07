@@ -23,10 +23,30 @@ I am currently strengthening these areas through personal, academic and applied 
 </a>
 
 ---
-## 🌐 Conecta conmigo / Connect with me
+## 🛠️ Tecnologías y herramientas / Technologies & Tools
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Walter_Chingg-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/walterchingg)
----
+<p>
+<img src="https://img.shields.io/badge/Python-yellow?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VS_Code-0390d5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_Bi-fcc41d?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_Apps-d872bd?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_Automate-3283f1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Excel-127b44?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MySQL_Workbench-255479?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub-141211?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REACT-65d9f9?style=for-the-badge"/>
+</p>
+
+
+## Lo que manejo Automatización industrial 
+<p>
+ <img src="https://img.shields.io/badge/Xinje-blue?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Autonics-ff751f?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Invertek-8c52ff?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Teltonika-021f77?style=for-the-badge"/>
+</p>
+
+
 ## 📢 Novedades / Latest Updates
 
 ### 🟡 29 de agosto de 2026
@@ -43,42 +63,15 @@ Proyectos desarrollados a partir de problemas, ideas e intereses de contexto lab
   <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
 </a>
 
+
 ## 📂 Automatización industrial - funciones, conexiones, importación de datos
 
-Proximamente....
-
-## 🛠️ Tecnologías y herramientas / Technologies & Tools
-
-### 👨‍💻 Lenguajes / Languages
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
-</p>
-
-### 📊 Data & BI
-
-<p>
-<img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-</p>
-
-### ⚙️ Herramientas / Tools
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="40"/>
-</p>
-
+proximamente
 ---
-## Lo que manejo Automatización industrial 
-<p>
- <img src="https://img.shields.io/badge/Xinje-blue?style=for-the-badge"/>
- <img src="https://img.shields.io/badge/Autonics-ff751f?style=for-the-badge"/>
- <img src="https://img.shields.io/badge/Invertek-8c52ff?style=for-the-badge"/>
- <img src="https://img.shields.io/badge/Teltonika-021f77?style=for-the-badge"/>
-</p>
+## 🌐 Conecta conmigo / Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Walter_Chingg-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/walterchingg)
+--
 
 ## 🧭 En construcción / Currently Building
 
