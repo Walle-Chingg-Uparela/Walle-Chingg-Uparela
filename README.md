@@ -71,7 +71,9 @@ Projects developed from problems, ideas and interests
 
 ## :bulb: Automatización industrial - funciones, conexiones, exportación de datos / Industrial Automation- Functions , conections & data exporattion
 
-proximamente...
+<a href="https://github.com/Walle-Chingg-Uparela/AUTOIND">
+    <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/AIND.jpg" width="800"/>
+</a>
 
 ---
 ## 🌐 Conecta conmigo / Connect with me
