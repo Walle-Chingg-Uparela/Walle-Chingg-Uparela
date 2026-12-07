@@ -2,14 +2,6 @@
 
 ![Portada](newportada.jpg)
 
-🚀 **Ingeniero en Mecatrónica | Data Analytics & Machine Learning**
-
-Ingeniero en Mecatrónica interesado en la intersección entre **automatización industrial, programación, análisis de datos y Machine Learning**.
-
-Actualmente estoy fortaleciendo estas áreas mediante proyectos personales, académicos y aplicados, buscando transformar datos y problemas de ingeniería en **información, herramientas y soluciones útiles para la toma de decisiones.**
-
-/ 
-
 🚀 **Mechatronics Engineer | Data Analytics & Machine Learning**
 
 Mechatronics Engineer interested in the intersection between **industrial automation, programming, data analytics and Machine Learning**.
@@ -35,6 +27,9 @@ I am currently strengthening these areas through personal, academic and applied 
 <img src="https://img.shields.io/badge/MySQL_Workbench-255479?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/GitHub-141211?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/REACT-65d9f9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GPT-11a47e?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Claude-d77655?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gemini-3893da?style=for-the-badge"/>
 </p>
 
 
