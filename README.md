@@ -15,6 +15,14 @@ I am currently strengthening these areas through personal, academic and applied 
 </a>
 
 ---
+
+## En lo que he estado 
+<a>
+  <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/PROCESS.jpg" width="800"/>
+</a>
+
+---
+
 ## 🛠️ Tecnologías y herramientas / Technologies & Tools
 
 <p>
