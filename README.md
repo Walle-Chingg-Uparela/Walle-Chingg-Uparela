@@ -72,6 +72,13 @@ Proximamente....
 </p>
 
 ---
+## Lo que manejo Automatización industrial 
+<p>
+ <img src="https://img.shields.io/badge/Xinje-blue?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Autonics-ff751f?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Invertek-8c52ff?style=for-the-badge"/>
+ <img src="https://img.shields.io/badge/Teltonika-021f77?style=for-the-badge"/>
+</p>
 
 ## 🧭 En construcción / Currently Building
 
