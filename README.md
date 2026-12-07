@@ -71,7 +71,7 @@ proximamente...
 [![LinkedIn](https://img.shields.io/badge/WalterChinggUparela-blue?style=for-the-badge&logo=LogMeIn&logoColor=white)](https://www.linkedin.com/in/walterchingg)
 
 <p>
-<a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail"/></a>
+<a href="mailto:wall.echingguparela@gmail.com"><img img src="https://img.shields.io/badge/Wall.echinguparela-red?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
   
 </p>
 
