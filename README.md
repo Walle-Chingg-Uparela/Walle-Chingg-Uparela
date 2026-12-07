@@ -55,7 +55,7 @@ I am currently strengthening these areas through personal, academic and applied 
 Projects developed from problems, ideas and interests
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
-  <img src="https://github.com/Walle-Chingg-Uparela/Mis-proyectos/blob/main/img/repositorycard.jpg" width="800"/>
+    <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/DATA.jpg" width="800"/>
 </a>
 
 
