@@ -48,7 +48,6 @@ I am currently strengthening these areas through personal, academic and applied 
  <img src="https://img.shields.io/badge/Invertek-8c52ff?style=for-the-badge"/>
  <img src="https://img.shields.io/badge/Teltonika-021f77?style=for-the-badge"/>
  <img src="https://img.shields.io/badge/Klemsan-orange?style=for-the-badge"/>
- <img src="https://img.shields.io/badge/Altus-green?style=for-the-badge"/>
 </p>
 
 
@@ -65,7 +64,10 @@ I am currently strengthening these areas through personal, academic and applied 
 ---
 ## 👨‍💻Wal in data 
 
-Projects developed from problems, ideas and interests
+Projects developed from problems, ideas and interests, here yoy will find dashboards and data apps for different context
+
+- Engineering office performance tracker dashboard.
+- Application for inventory and product loan tracking ( in progress).
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/DATA.jpg" width="800"/>
