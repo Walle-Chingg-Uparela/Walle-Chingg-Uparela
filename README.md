@@ -1,29 +1,29 @@
-# 👋 Hola, soy Walter Chingg Uparela (Wall.e) / Hi, I'm Walter Chingg Uparela (Wall.e)
+# 👋 Hi, I'm Walter Chingg Uparela (Wall.e)
 
 ![Portada](newportada.jpg)
 
 🚀 **Mechatronics Engineer | Data Analytics & Machine Learning**
 
-Analista de datos con base en automatización industrial y soporte técnico
+Data analist with basments in industrial automation & Technic Support
 
 I am currently strengthening these areas through personal, academic and applied projects, with the goal of transforming data and engineering problems into **useful information, tools and solutions for decision-making.**
 
 ---
-##  Un poco acerca de mi 
+##  About me
 <a>
   <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/WalterChingg.jpg" width="800"/>
 </a>
 
 ---
 
-## En lo que he estado 
+## What i´ve been on...
 <a>
   <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/PROCESS.jpg" width="800"/>
 </a>
 
 ---
 
-## 🛠️ Tecnologías y herramientas / Technologies & Tools
+## 🛠️ Technologies & Tools
 
 <p>
 <img src="https://img.shields.io/badge/Python-yellow?style=for-the-badge"/>
@@ -41,7 +41,7 @@ I am currently strengthening these areas through personal, academic and applied 
 </p>
 
 
-## Lo que manejo Automatización industrial 
+## what's my jam on Industrial Automation? 
 <p>
  <img src="https://img.shields.io/badge/Xinje-blue?style=for-the-badge"/>
  <img src="https://img.shields.io/badge/Autonics-ff751f?style=for-the-badge"/>
@@ -52,12 +52,15 @@ I am currently strengthening these areas through personal, academic and applied 
 </p>
 
 
-## 📢 Novedades / Latest Updates
+## 📢 Latest Updates
 
-### 🟡 07 de diciembre de 2026
-🚀 **Actualización del perfil**
+### 🟡 December the 7th , 2026
+🚀 **Profile Update**
 
-- alguien en la oficina de ingeniería pregunta ¿como nos desenvolvimos durante este periodo? ¿ alguien sabe? ¿ hay mediciones? , la respuesta directa es no, dentro de las oficinas de ingeniería existen mediciones que estan implicitas dentro de los procesos realizados diariamente y que son necesarios a tener en cuenta para retroalimentar el equipo y de paso compartir la visión con las otras areas involucradas, para esto , construi mi tablero de rendimiento de la oficina de ingenieria, un desarrollo que permite hacer seguimiento de rendimiento en la prestación de servicio de soporte técnico, cubriendo aspectos temporales y categoricos utiles en procesos tecnicos y comerciales.
+
+
+- Someone at the office asks "¿how are we doing?", "¿does anyone know?", "¿ is there actually any metrics?", the answer is no, inside engineering offices exist implicit metrics related to the daily process and those are the key to generate an accurate feedback for the team so in that way we can share useful information to other teams in the company, therefore, i built my own engineering office performance tracker dashboard , a development that (as it's name sugest) evaluate the performance in the process of technical support service , covering time , categoric and comercial aspects.
+
 
 ---
 ## 👨‍💻Wal in data 
@@ -69,14 +72,13 @@ Projects developed from problems, ideas and interests
 </a>
 
 
-## :bulb: Automatización industrial - funciones, conexiones, exportación de datos / Industrial Automation- Functions , conections & data exporattion
-
+## :bulb: Industrial Automation - functions, conecctions & data exportation 
 <a href="https://github.com/Walle-Chingg-Uparela/AUTOIND">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/AIND.jpg" width="800"/>
 </a>
 
 ---
-## 🌐 Conecta conmigo / Connect with me
+## 🌐 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/WalterChinggUparela-blue?style=for-the-badge&logo=LogMeIn&logoColor=white)](https://www.linkedin.com/in/walterchingg)
 
