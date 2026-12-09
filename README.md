@@ -78,7 +78,7 @@ Projects developed from problems, ideas and interests, here yoy will find dashbo
 
 Some useful excersices to know and remember a little something of industrial automation, some of them, the daily issue on industry
 
-- Comunication bewteen EMD series klensam energymeter and TS3 series Xinje HMI screen
+- Comunication bewteen EMD series klensam energymeter and TS3 series Xinje HMI screen with RS-485 Protocol
   
 <a href="https://github.com/Walle-Chingg-Uparela/AUTOIND">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/AIND.jpg" width="800"/>
