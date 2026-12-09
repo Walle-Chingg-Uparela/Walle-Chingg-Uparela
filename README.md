@@ -67,7 +67,7 @@ I am currently strengthening these areas through personal, academic and applied 
 Projects developed from problems, ideas and interests, here yoy will find dashboards and data apps for different context
 
 - Engineering office performance tracker dashboard.
-- Application for inventory and product loan tracking ( in progress).
+- Application for inventory and product loan tracking (in progress).
 
 <a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/DATA.jpg" width="800"/>
@@ -75,6 +75,11 @@ Projects developed from problems, ideas and interests, here yoy will find dashbo
 
 
 ## :bulb: Industrial Automation - functions, conecctions & data exportation 
+
+Some useful excersices to know and remember a little something of industrial automation, some of them, the daily issue on industry
+
+- Comunication bewteen EMD series klensam energymeter and TS3 series Xinje HMI screen
+  
 <a href="https://github.com/Walle-Chingg-Uparela/AUTOIND">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/AIND.jpg" width="800"/>
 </a>
