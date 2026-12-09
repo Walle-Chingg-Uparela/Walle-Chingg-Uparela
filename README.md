@@ -62,7 +62,7 @@ I am currently strengthening these areas through personal, academic and applied 
 
 
 ---
-## 👨‍💻Wal in data 
+## 👨‍💻Wal in DATA
 
 Projects developed from problems, ideas and interests, here yoy will find dashboards and data apps for different context
 
