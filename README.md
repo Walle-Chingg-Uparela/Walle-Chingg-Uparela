@@ -69,7 +69,7 @@ Projects developed from problems, ideas and interests, here yoy will find dashbo
 - Engineering office performance tracker dashboard.
 - Application for inventory and product loan tracking (in progress).
 
-<a href="https://github.com/Walle-Chingg-Uparela/Mis-proyectos">
+<a href="https://github.com/Walle-Chingg-Uparela/Data">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/DATA.jpg" width="800"/>
 </a>
 
