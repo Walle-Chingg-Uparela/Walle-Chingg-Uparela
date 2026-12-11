@@ -67,7 +67,6 @@ I am currently strengthening these areas through personal, academic and applied 
 Projects developed from problems, ideas and interests, here yoy will find dashboards and data apps for different context
 
 - Engineering office performance tracker dashboard.
-- Application for inventory and product loan tracking (in progress).
 
 <a href="https://github.com/Walle-Chingg-Uparela/Data">
     <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/DATA.jpg" width="800"/>
